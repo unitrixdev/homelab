@@ -1,0 +1,24 @@
+# Секреты и локальное окружение
+.env
+*.env
+!.env.example
+*.key
+*.pem
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Личные данные, выгрузки и дампы БД
+data/
+raw/
+incoming/
+format_openscale/
+openScale_export_*.csv
+openScale.db*
+*.db
+*.db-wal
+*.db-shm
+*.dump
+*.sql.gz

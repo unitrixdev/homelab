@@ -1,0 +1,15 @@
+[Unit]
+Description=Health Ingestor v1 (openScale Raw-First ingestor)
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+User=<APP_USER>
+WorkingDirectory=/home/<APP_USER>/health-ingestor
+EnvironmentFile=/home/<APP_USER>/health-ingestor/.env
+ExecStart=/home/<APP_USER>/health-ingestor/venv/bin/python /home/<APP_USER>/health-ingestor/app.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
